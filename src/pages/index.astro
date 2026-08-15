@@ -1,0 +1,18 @@
+---
+import Layout from '@/layouts/layout.astro';
+
+import Hero from '@/components/hero.astro';
+import About from '@/components/about.astro';
+import Footer from '@/components/footer.astro';
+
+import { App } from '@/components/app';
+import CategoryIcons from '@/components/categories/category-icons/category-icons';
+---
+
+<Layout title="Lunora | Ambient Sounds for Focus and Calm">
+  <Hero />
+  <CategoryIcons client:load />
+  <App client:load />
+  <About />
+  <Footer />
+</Layout>
